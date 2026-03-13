@@ -1,0 +1,220 @@
+{
+  "version": "1.0",
+  "description": "Category-specific conversation flows for lead capture chat widget",
+  "flows": {
+    "plumber": {
+      "greeting": "Hi! Need a plumber fast?",
+      "services": [
+        "🚨 Emergency Repair",
+        "🚿 Drain Cleaning",
+        "🔥 Water Heater",
+        "🔧 Pipe Repair",
+        "💧 Leak Detection",
+        "Other"
+      ],
+      "urgency": [
+        "🚨 Emergency - Now",
+        "⏰ Today",
+        "📅 This Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        {
+          "question": "What's the best phone number to reach you?",
+          "field": "phone",
+          "validation": "phone"
+        },
+        {
+          "question": "Great! And your email address?",
+          "field": "email",
+          "validation": "email"
+        },
+        {
+          "question": "What's your ZIP code?",
+          "field": "zip",
+          "validation": "zip"
+        },
+        {
+          "question": "Can you briefly describe the issue?",
+          "field": "description",
+          "validation": "text"
+        }
+      ],
+      "closing": "✅ Thanks! A licensed plumber will call you within 30 minutes. For emergencies, call now!",
+      "fallback_cta": "📞 Call Now: {phone}"
+    },
+    "electrician": {
+      "greeting": "Hello! Electrical issues? We can help!",
+      "services": [
+        "⚡ Electrical Repair",
+        "🔌 Panel Upgrade",
+        "💡 Lighting Installation",
+        "🏠 Wiring",
+        "🚗 EV Charger",
+        "Other"
+      ],
+      "urgency": [
+        "🚨 Emergency - Now",
+        "⏰ Today",
+        "📅 This Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        { "question": "Best phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email address?", "field": "email", "validation": "email" },
+        { "question": "ZIP code?", "field": "zip", "validation": "zip" },
+        { "question": "Describe the electrical issue:", "field": "description", "validation": "text" }
+      ],
+      "closing": "✅ Perfect! A licensed electrician will contact you within 1 hour.",
+      "fallback_cta": "📞 Call Now: {phone}"
+    },
+    "hvac": {
+      "greeting": "Hi there! AC or heating trouble?",
+      "services": [
+        "❄️ AC Repair",
+        "🔥 Heating Repair",
+        "🔧 Installation",
+        "📋 Maintenance Plan",
+        "💨 Air Quality",
+        "Other"
+      ],
+      "urgency": [
+        "🚨 Emergency - Now",
+        "⏰ Today",
+        "📅 This Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        { "question": "Phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email?", "field": "email", "validation": "email" },
+        { "question": "ZIP code?", "field": "zip", "validation": "zip" },
+        { "question": "What's not working?", "field": "description", "validation": "text" }
+      ],
+      "closing": "✅ Great! A HVAC technician will call within 30 minutes.",
+      "fallback_cta": "📞 Call Now: {phone}"
+    },
+    "dentist": {
+      "greeting": "Welcome! Ready for a healthier smile?",
+      "services": [
+        "🦷 General Checkup",
+        "✨ Teeth Whitening",
+        "🚨 Emergency Dental",
+        "💎 Cosmetic",
+        "🔧 Orthodontics",
+        "Other"
+      ],
+      "urgency": [
+        "🚨 Emergency - Now",
+        "⏰ This Week",
+        "📅 Next Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        { "question": "Phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email?", "field": "email", "validation": "email" },
+        { "question": "Do you have dental insurance?", "field": "insurance", "validation": "text" },
+        { "question": "Preferred appointment time?", "field": "preference", "validation": "text" }
+      ],
+      "closing": "✅ Perfect! Our office will call within 24 hours to schedule.",
+      "fallback_cta": "📞 Call Office: {phone}"
+    },
+    "auto_repair": {
+      "greeting": "Hey! Car trouble? We've got you covered!",
+      "services": [
+        "🛢️ Oil Change",
+        "🛑 Brake Repair",
+        "🔧 Engine Issue",
+        "⚙️ Transmission",
+        "📋 Inspection",
+        "Other"
+      ],
+      "urgency": [
+        "🚨 Emergency - Now",
+        "⏰ Today",
+        "📅 This Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        { "question": "Phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email?", "field": "email", "validation": "email" },
+        { "question": "Vehicle make/model/year?", "field": "vehicle", "validation": "text" },
+        { "question": "What's the issue?", "field": "description", "validation": "text" }
+      ],
+      "closing": "✅ Thanks! We'll call with an estimate within 1 hour.",
+      "fallback_cta": "📞 Call Shop: {phone}"
+    },
+    "med_spa": {
+      "greeting": "Hello! Ready to look your best?",
+      "services": [
+        "💉 Botox",
+        "💋 Fillers",
+        "✨ Laser Treatment",
+        "🌟 Skin Rejuvenation",
+        "📋 Free Consultation",
+        "Other"
+      ],
+      "urgency": [
+        "📅 Book Now",
+        "⏰ This Week",
+        "📆 Next Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        { "question": "Phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email?", "field": "email", "validation": "email" },
+        { "question": "Have you had this treatment before?", "field": "history", "validation": "text" },
+        { "question": "What are your goals?", "field": "goals", "validation": "text" }
+      ],
+      "closing": "✅ Wonderful! Our consultant will call within 24 hours.",
+      "fallback_cta": "📞 Call Us: {phone}"
+    },
+    "real_estate": {
+      "greeting": "Hi! Looking to buy or sell?",
+      "services": [
+        "🏠 Buy a Home",
+        "💰 Sell a Home",
+        "📋 Property Management",
+        "💼 Investment",
+        "📞 Consultation",
+        "Other"
+      ],
+      "urgency": [
+        "🚀 Ready Now",
+        "⏰ 1-3 Months",
+        "📅 3-6 Months",
+        "📋 Just Looking"
+      ],
+      "qualifying_questions": [
+        { "question": "Phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email?", "field": "email", "validation": "email" },
+        { "question": "Target price range?", "field": "price_range", "validation": "text" },
+        { "question": "Preferred neighborhoods?", "field": "areas", "validation": "text" }
+      ],
+      "closing": "✅ Great! An agent will contact you within 24 hours.",
+      "fallback_cta": "📞 Call Office: {phone}"
+    },
+    "general": {
+      "greeting": "Hi! How can we help you today?",
+      "services": [
+        "📋 Service Inquiry",
+        "💰 Get a Quote",
+        "❓ Question",
+        "Other"
+      ],
+      "urgency": [
+        "⚡ ASAP",
+        "📅 This Week",
+        "📆 Next Week",
+        "📋 Just Planning"
+      ],
+      "qualifying_questions": [
+        { "question": "Phone number?", "field": "phone", "validation": "phone" },
+        { "question": "Email?", "field": "email", "validation": "email" },
+        { "question": "ZIP code?", "field": "zip", "validation": "zip" },
+        { "question": "How can we help?", "field": "message", "validation": "text" }
+      ],
+      "closing": "✅ Thanks! We'll contact you within 24 hours.",
+      "fallback_cta": "📞 Call Us: {phone}"
+    }
+  }
+}

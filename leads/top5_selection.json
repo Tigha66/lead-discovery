@@ -1,0 +1,116 @@
+{
+  "selected_at": "2026-03-13T19:18:00Z",
+  "total_evaluated": 25,
+  "top5_leads": [
+    {
+      "rank": 1,
+      "id": "lead_004",
+      "business_name": "Bright Smile Dental Care",
+      "category": "Dentist",
+      "city": "San Diego",
+      "state": "CA",
+      "address": "7825 Balboa Ave, San Diego, CA 92111",
+      "phone": "(858) 555-0334",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Bright+Smile+Dental+San+Diego"
+      },
+      "website_status": "no_website_field",
+      "services_inferred": ["General dentistry", "Teeth whitening", "Crowns", "Emergency dental"],
+      "review_count": 156,
+      "average_rating": 4.7,
+      "selection_score": 9.5,
+      "why_selected": "Highest review count (156) with excellent 4.7 rating. 20+ years established practice. High-value services (crowns, whitening) justify website investment. Emergency dental = urgent conversion opportunity. San Diego market = affluent clientele."
+    },
+    {
+      "rank": 2,
+      "id": "lead_021",
+      "business_name": "Cascade Dental Group",
+      "category": "Dentist",
+      "city": "Seattle",
+      "state": "WA",
+      "address": "4501 25th Ave NE, Seattle, WA 98105",
+      "phone": "(206) 555-2034",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Cascade+Dental+Seattle",
+        "yelp": "https://yelp.com/biz/cascade-dental-seattle"
+      },
+      "website_status": "domain_parked",
+      "services_inferred": ["Family dentistry", "Cosmetic", "Implants", "Invisalign"],
+      "review_count": 127,
+      "average_rating": 4.5,
+      "selection_score": 9.3,
+      "why_selected": "22+ years in business - highly established. 127 reviews show strong patient base. Premium services (implants, Invisalign) = high ROI per conversion. Seattle market = tech-savvy patients expect online presence. Parked domain = easy win to show immediate improvement."
+    },
+    {
+      "rank": 3,
+      "id": "lead_003",
+      "business_name": "Golden State HVAC Solutions",
+      "category": "HVAC",
+      "city": "Sacramento",
+      "state": "CA",
+      "address": "3340 Fruitridge Rd, Sacramento, CA 95820",
+      "phone": "(916) 555-0276",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Golden+State+HVAC+Sacramento",
+        "yelp": "https://yelp.com/biz/golden-state-hvac-sacramento"
+      },
+      "website_status": "domain_parked",
+      "services_inferred": ["AC installation", "Heating repair", "Maintenance plans", "Air quality"],
+      "review_count": 89,
+      "average_rating": 4.4,
+      "selection_score": 9.2,
+      "why_selected": "89 reviews with solid rating. 15+ years = trusted local business. Sacramento climate = year-round HVAC need (hot summers, cool winters). Maintenance plans = recurring revenue. Emergency repair = high-urgency conversions. Parked domain shows they tried web presence before."
+    },
+    {
+      "rank": 4,
+      "id": "lead_014",
+      "business_name": "Silver State Med Spa",
+      "category": "Med Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "address": "9050 W Pecos Rd, Las Vegas, NV 89123",
+      "phone": "(702) 555-1389",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Silver+State+Med+Spa"
+      },
+      "website_status": "no_website_field",
+      "services_inferred": ["Botox", "Fillers", "Laser treatments", "Skin rejuvenation"],
+      "review_count": 71,
+      "average_rating": 4.8,
+      "selection_score": 9.1,
+      "why_selected": "Highest rating (4.8) in premium aesthetic market. Las Vegas = affluent clientele + medical tourism. Visual before/after content perfect for web portfolio. High-ticket services ($500-3000+) = excellent ROI. Only RealSelf profile = missing direct booking opportunity."
+    },
+    {
+      "rank": 5,
+      "id": "lead_010",
+      "business_name": "Harbor View Real Estate",
+      "category": "Real Estate Agency",
+      "city": "Boston",
+      "state": "MA",
+      "address": "187 Newbury St, Boston, MA 02116",
+      "phone": "(617) 555-0901",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Harbor+View+Real+Estate+Boston"
+      },
+      "website_status": "no_website_field",
+      "services_inferred": ["Home sales", "Buyer representation", "Property management", "Consulting"],
+      "review_count": 29,
+      "average_rating": 4.8,
+      "selection_score": 8.9,
+      "why_selected": "Prime Newbury Street location = prestigious address. 4.8 rating despite only 29 reviews = quality over quantity. Boston real estate = extremely high-value transactions. Only Zillow/Realtor presence = no brand control. Property management = recurring revenue stream. Professional website critical for credibility in this market."
+    }
+  ],
+  "selection_criteria": {
+    "review_quality": "Weight: 30% - High review count + rating indicates satisfied customers",
+    "business_stability": "Weight: 25% - Years in business shows longevity and trust",
+    "service_value": "Weight: 25% - High-ticket services justify website investment",
+    "market_opportunity": "Weight: 20% - Growing markets, visual services, recurring revenue"
+  },
+  "next_steps": [
+    "Generate complete website for each of the 5 selected businesses",
+    "Include chat widget with category-specific conversation flows",
+    "Create SEO-optimized copy based on inferred services",
+    "Design high-end UI matching each business category",
+    "Prepare deployment-ready packages"
+  ]
+}

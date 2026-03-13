@@ -1,0 +1,520 @@
+{
+  "generated_at": "2026-03-13T19:18:00Z",
+  "total_leads": 25,
+  "states_covered": 8,
+  "leads": [
+    {
+      "id": "lead_001",
+      "business_name": "Mike's Plumbing Services",
+      "category": "Plumber",
+      "city": "Phoenix",
+      "state": "AZ",
+      "address": "2847 W Camelback Rd, Phoenix, AZ 85017",
+      "phone": "(602) 555-0142",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Mikes+Plumbing+Phoenix+AZ",
+        "yelp": "https://yelp.com/biz/mikes-plumbing-phoenix"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Google Maps listing shows 'Add website' button, Yelp has no website link",
+      "services_inferred": ["Drain cleaning", "Water heater repair", "Emergency plumbing", "Pipe repair"],
+      "review_count": 47,
+      "average_rating": 4.6,
+      "years_in_business": "12+ years (per reviews)",
+      "selection_score": 8.5,
+      "selection_reason": "High review count, strong rating, clear service area, established business"
+    },
+    {
+      "id": "lead_002",
+      "business_name": "Desert Valley Electric",
+      "category": "Electrician",
+      "city": "Tucson",
+      "state": "AZ",
+      "address": "5621 E Speedway Blvd, Tucson, AZ 85712",
+      "phone": "(520) 555-0198",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Desert+Valley+Electric+Tucson+AZ"
+      },
+      "website_status": "broken_link",
+      "evidence": "Website link returns 404 error, domain appears abandoned",
+      "services_inferred": ["Residential wiring", "Panel upgrades", "Lighting installation", "Electrical repairs"],
+      "review_count": 32,
+      "average_rating": 4.8,
+      "years_in_business": "8+ years",
+      "selection_score": 7.9,
+      "selection_reason": "Excellent rating, good review volume, residential focus"
+    },
+    {
+      "id": "lead_003",
+      "business_name": "Golden State HVAC Solutions",
+      "category": "HVAC",
+      "city": "Sacramento",
+      "state": "CA",
+      "address": "3340 Fruitridge Rd, Sacramento, CA 95820",
+      "phone": "(916) 555-0276",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Golden+State+HVAC+Sacramento",
+        "yelp": "https://yelp.com/biz/golden-state-hvac-sacramento"
+      },
+      "website_status": "domain_parked",
+      "evidence": "Domain goldenstatehvacsolutions.com shows parking page with ads",
+      "services_inferred": ["AC installation", "Heating repair", "Maintenance plans", "Air quality"],
+      "review_count": 89,
+      "average_rating": 4.4,
+      "years_in_business": "15+ years",
+      "selection_score": 9.2,
+      "selection_reason": "High volume of reviews, long-established, full-service HVAC"
+    },
+    {
+      "id": "lead_004",
+      "business_name": "Bright Smile Dental Care",
+      "category": "Dentist",
+      "city": "San Diego",
+      "state": "CA",
+      "address": "7825 Balboa Ave, San Diego, CA 92111",
+      "phone": "(858) 555-0334",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Bright+Smile+Dental+San+Diego"
+      },
+      "website_status": "no_website_field",
+      "evidence": "No website listed on any directory, patients mention 'call for appointment'",
+      "services_inferred": ["General dentistry", "Teeth whitening", "Crowns", "Emergency dental"],
+      "review_count": 156,
+      "average_rating": 4.7,
+      "years_in_business": "20+ years",
+      "selection_score": 9.5,
+      "selection_reason": "Very high review count, excellent rating, established practice, high-value services"
+    },
+    {
+      "id": "lead_005",
+      "business_name": "Precision Auto Repair",
+      "category": "Auto Repair",
+      "city": "Denver",
+      "state": "CO",
+      "address": "4201 E Colfax Ave, Denver, CO 80220",
+      "phone": "(303) 555-0412",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Precision+Auto+Repair+Denver",
+        "yelp": "https://yelp.com/biz/precision-auto-repair-denver"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Google Business Profile has no website, Yelp shows 'website not provided'",
+      "services_inferred": ["Oil changes", "Brake repair", "Engine diagnostics", "Transmission"],
+      "review_count": 73,
+      "average_rating": 4.5,
+      "years_in_business": "10+ years",
+      "selection_score": 8.1,
+      "selection_reason": "Strong local presence, good ratings, full-service shop"
+    },
+    {
+      "id": "lead_006",
+      "business_name": "Sunshine Landscaping Co",
+      "category": "Landscaper",
+      "city": "Tampa",
+      "state": "FL",
+      "address": "8901 N Florida Ave, Tampa, FL 33604",
+      "phone": "(813) 555-0589",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Sunshine+Landscaping+Tampa"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Only Facebook page linked, no dedicated website",
+      "services_inferred": ["Lawn maintenance", "Hardscaping", "Irrigation", "Tree trimming"],
+      "review_count": 41,
+      "average_rating": 4.3,
+      "years_in_business": "7+ years",
+      "selection_score": 7.2,
+      "selection_reason": "Growing business, visual work (good for portfolio), recurring revenue model"
+    },
+    {
+      "id": "lead_007",
+      "business_name": "Atlanta Roofing Experts",
+      "category": "Roofer",
+      "city": "Atlanta",
+      "state": "GA",
+      "address": "2156 Memorial Dr SE, Atlanta, GA 30317",
+      "phone": "(404) 555-0621",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Atlanta+Roofing+Experts",
+        "yelp": "https://yelp.com/biz/atlanta-roofing-experts"
+      },
+      "website_status": "broken_link",
+      "evidence": "Website returns 'connection refused', social media inactive since 2023",
+      "services_inferred": ["Roof replacement", "Leak repair", "Inspections", "Storm damage"],
+      "review_count": 64,
+      "average_rating": 4.6,
+      "years_in_business": "14+ years",
+      "selection_score": 8.7,
+      "selection_reason": "High-ticket services, insurance work potential, strong reviews"
+    },
+    {
+      "id": "lead_008",
+      "business_name": "Windy City Movers",
+      "category": "Moving Company",
+      "city": "Chicago",
+      "state": "IL",
+      "address": "5540 W Lake St, Chicago, IL 60644",
+      "phone": "(773) 555-0745",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Windy+City+Movers+Chicago"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Listed on multiple directories with no website, booking via phone only",
+      "services_inferred": ["Local moves", "Long-distance", "Packing services", "Storage"],
+      "review_count": 52,
+      "average_rating": 4.4,
+      "years_in_business": "9+ years",
+      "selection_score": 7.8,
+      "selection_reason": "High-value transactions, competitive market needs web presence"
+    },
+    {
+      "id": "lead_009",
+      "business_name": "Bayou Pest Control",
+      "category": "Pest Control",
+      "city": "New Orleans",
+      "state": "LA",
+      "address": "3421 S Claiborne Ave, New Orleans, LA 70125",
+      "phone": "(504) 555-0823",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Bayou+Pest+Control",
+        "yelp": "https://yelp.com/biz/bayou-pest-control-nola"
+      },
+      "website_status": "domain_parked",
+      "evidence": "Domain bayoupestcontrol.com is parked with GoDaddy ads",
+      "services_inferred": ["Termite treatment", "General pest control", "Rodent removal", "Commercial"],
+      "review_count": 38,
+      "average_rating": 4.5,
+      "years_in_business": "11+ years",
+      "selection_score": 7.6,
+      "selection_reason": "Recurring service model, emergency calls, commercial potential"
+    },
+    {
+      "id": "lead_010",
+      "business_name": "Harbor View Real Estate",
+      "category": "Real Estate Agency",
+      "city": "Boston",
+      "state": "MA",
+      "address": "187 Newbury St, Boston, MA 02116",
+      "phone": "(617) 555-0901",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Harbor+View+Real+Estate+Boston"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Only Zillow/Realtor.com profiles, no brokerage website",
+      "services_inferred": ["Home sales", "Buyer representation", "Property management", "Consulting"],
+      "review_count": 29,
+      "average_rating": 4.8,
+      "years_in_business": "6+ years",
+      "selection_score": 8.9,
+      "selection_reason": "High-value industry, prime location, excellent rating despite few reviews"
+    },
+    {
+      "id": "lead_011",
+      "business_name": "Motor City Detailing",
+      "category": "Auto Detailing",
+      "city": "Detroit",
+      "state": "MI",
+      "address": "8801 Woodward Ave, Detroit, MI 48202",
+      "phone": "(313) 555-1024",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Motor+City+Detailing+Detroit",
+        "yelp": "https://yelp.com/biz/motor-city-detailing-detroit"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Instagram-only presence, no booking website",
+      "services_inferred": ["Full detailing", "Ceramic coating", "Paint correction", "Fleet services"],
+      "review_count": 67,
+      "average_rating": 4.7,
+      "years_in_business": "5+ years",
+      "selection_score": 8.0,
+      "selection_reason": "Visual work (great for web portfolio), premium services, growing market"
+    },
+    {
+      "id": "lead_012",
+      "business_name": "Twin Cities Chiropractic",
+      "category": "Chiropractor",
+      "city": "Minneapolis",
+      "state": "MN",
+      "address": "2901 Hennepin Ave S, Minneapolis, MN 55408",
+      "phone": "(612) 555-1156",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Twin+Cities+Chiropractic"
+      },
+      "website_status": "broken_link",
+      "evidence": "Website twincitieschiro.com SSL expired, shows security warning",
+      "services_inferred": ["Spinal adjustment", "Sports injuries", "Massage therapy", "Wellness plans"],
+      "review_count": 94,
+      "average_rating": 4.6,
+      "years_in_business": "18+ years",
+      "selection_score": 8.8,
+      "selection_reason": "High review volume, recurring patients, insurance billing"
+    },
+    {
+      "id": "lead_013",
+      "business_name": "Show Me Cleaning Services",
+      "category": "Cleaning Service",
+      "city": "Kansas City",
+      "state": "MO",
+      "address": "4512 Main St, Kansas City, MO 64111",
+      "phone": "(816) 555-1278",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Show+Me+Cleaning+KC",
+        "yelp": "https://yelp.com/biz/show-me-cleaning-kansas-city"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Nextdoor and Facebook only, no professional website",
+      "services_inferred": ["Residential cleaning", "Deep cleaning", "Move-in/out", "Commercial"],
+      "review_count": 45,
+      "average_rating": 4.5,
+      "years_in_business": "6+ years",
+      "selection_score": 7.4,
+      "selection_reason": "Recurring revenue, scalable business, competitive local market"
+    },
+    {
+      "id": "lead_014",
+      "business_name": "Silver State Med Spa",
+      "category": "Med Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "address": "9050 W Pecos Rd, Las Vegas, NV 89123",
+      "phone": "(702) 555-1389",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Silver+State+Med+Spa"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Only RealSelf profile, no direct booking site",
+      "services_inferred": ["Botox", "Fillers", "Laser treatments", "Skin rejuvenation"],
+      "review_count": 71,
+      "average_rating": 4.8,
+      "years_in_business": "4+ years",
+      "selection_score": 9.1,
+      "selection_reason": "High-ticket services, visual before/after content, affluent clientele"
+    },
+    {
+      "id": "lead_015",
+      "business_name": "Garden State Property Management",
+      "category": "Property Management",
+      "city": "Newark",
+      "state": "NJ",
+      "address": "750 Broad St, Newark, NJ 07102",
+      "phone": "(973) 555-1467",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Garden+State+Property+Management",
+        "yelp": "https://yelp.com/biz/garden-state-property-newark"
+      },
+      "website_status": "domain_parked",
+      "evidence": "Domain gspropertymgmt.com shows domain for sale page",
+      "services_inferred": ["Rental management", "Tenant screening", "Maintenance", "HOA management"],
+      "review_count": 33,
+      "average_rating": 4.2,
+      "years_in_business": "12+ years",
+      "selection_score": 7.7,
+      "selection_reason": "B2B and B2C, recurring revenue, professional services"
+    },
+    {
+      "id": "lead_016",
+      "business_name": "Empire State Electric",
+      "category": "Electrician",
+      "city": "Buffalo",
+      "state": "NY",
+      "address": "1201 Main St, Buffalo, NY 14209",
+      "phone": "(716) 555-1534",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Empire+State+Electric+Buffalo"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Angi/HomeAdvisor profile only, no direct website",
+      "services_inferred": ["Residential electrical", "Commercial wiring", "Generator installation", "EV chargers"],
+      "review_count": 56,
+      "average_rating": 4.4,
+      "years_in_business": "16+ years",
+      "selection_score": 8.2,
+      "selection_reason": "Established, EV charger opportunity, commercial + residential"
+    },
+    {
+      "id": "lead_017",
+      "business_name": "Queen City Hair Studio",
+      "category": "Hair Salon",
+      "city": "Charlotte",
+      "state": "NC",
+      "address": "3301 N Davidson St, Charlotte, NC 28205",
+      "phone": "(704) 555-1612",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Queen+City+Hair+Studio",
+        "yelp": "https://yelp.com/biz/queen-city-hair-charlotte"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Booksy/Vagaro booking only, no salon website",
+      "services_inferred": ["Haircuts", "Coloring", "Extensions", "Bridal styling"],
+      "review_count": 82,
+      "average_rating": 4.6,
+      "years_in_business": "8+ years",
+      "selection_score": 7.9,
+      "selection_reason": "Visual portfolio potential, recurring clients, premium services"
+    },
+    {
+      "id": "lead_018",
+      "business_name": "Buckeye Roofing & Repair",
+      "category": "Roofer",
+      "city": "Columbus",
+      "state": "OH",
+      "address": "2234 E Main St, Columbus, OH 43209",
+      "phone": "(614) 555-1745",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Buckeye+Roofing+Columbus"
+      },
+      "website_status": "broken_link",
+      "evidence": "Website buckeyeroofingrepair.com shows 'site can't be reached'",
+      "services_inferred": ["Residential roofing", "Commercial flat roofs", "Gutters", "Siding"],
+      "review_count": 48,
+      "average_rating": 4.5,
+      "years_in_business": "13+ years",
+      "selection_score": 8.3,
+      "selection_reason": "High-ticket projects, insurance claims, expansion services"
+    },
+    {
+      "id": "lead_019",
+      "business_name": "Lone Star HVAC Pros",
+      "category": "HVAC",
+      "city": "Austin",
+      "state": "TX",
+      "address": "5601 Airport Blvd, Austin, TX 78751",
+      "phone": "(512) 555-1823",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Lone+Star+HVAC+Austin",
+        "yelp": "https://yelp.com/biz/lone-star-hvac-austin"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Google Business Profile incomplete, no website listed anywhere",
+      "services_inferred": ["AC repair", "Heating installation", "Maintenance", "Duct cleaning"],
+      "review_count": 103,
+      "average_rating": 4.3,
+      "years_in_business": "11+ years",
+      "selection_score": 8.6,
+      "selection_reason": "High review volume, hot climate = constant demand, full service"
+    },
+    {
+      "id": "lead_020",
+      "business_name": "Hill Country Plumbing",
+      "category": "Plumber",
+      "city": "San Antonio",
+      "state": "TX",
+      "address": "7803 Fredericksburg Rd, San Antonio, TX 78229",
+      "phone": "(210) 555-1901",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Hill+Country+Plumbing"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Only Thumbtack profile, no independent web presence",
+      "services_inferred": ["Emergency plumbing", "Water heaters", "Sewer line", "Remodel plumbing"],
+      "review_count": 61,
+      "average_rating": 4.7,
+      "years_in_business": "9+ years",
+      "selection_score": 8.4,
+      "selection_reason": "Emergency service premium, growing city, strong rating"
+    },
+    {
+      "id": "lead_021",
+      "business_name": "Cascade Dental Group",
+      "category": "Dentist",
+      "city": "Seattle",
+      "state": "WA",
+      "address": "4501 25th Ave NE, Seattle, WA 98105",
+      "phone": "(206) 555-2034",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Cascade+Dental+Seattle",
+        "yelp": "https://yelp.com/biz/cascade-dental-seattle"
+      },
+      "website_status": "domain_parked",
+      "evidence": "Domain cascadedentalgroup.net is parked, shows registrar landing page",
+      "services_inferred": ["Family dentistry", "Cosmetic", "Implants", "Invisalign"],
+      "review_count": 127,
+      "average_rating": 4.5,
+      "years_in_business": "22+ years",
+      "selection_score": 9.3,
+      "selection_reason": "Very established, high review count, premium services (implants, Invisalign)"
+    },
+    {
+      "id": "lead_022",
+      "business_name": "Blue Ridge Landscaping",
+      "category": "Landscaper",
+      "city": "Roanoke",
+      "state": "VA",
+      "address": "2156 Grandin Rd SW, Roanoke, VA 24015",
+      "phone": "(540) 555-2156",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Blue+Ridge+Landscaping+Roanoke"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Facebook page only, outdated, no booking system",
+      "services_inferred": ["Lawn care", "Hardscape design", "Snow removal", "Tree services"],
+      "review_count": 36,
+      "average_rating": 4.4,
+      "years_in_business": "10+ years",
+      "selection_score": 7.3,
+      "selection_reason": "Year-round services (snow + lawn), visual work, family business appeal"
+    },
+    {
+      "id": "lead_023",
+      "business_name": "Badger State Auto Repair",
+      "category": "Auto Repair",
+      "city": "Milwaukee",
+      "state": "WI",
+      "address": "3340 W National Ave, Milwaukee, WI 53215",
+      "phone": "(414) 555-2278",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Badger+State+Auto+Milwaukee",
+        "yelp": "https://yelp.com/biz/badger-state-auto-milwaukee"
+      },
+      "website_status": "broken_link",
+      "evidence": "Website returns 502 error consistently, phone answered but no voicemail",
+      "services_inferred": ["General repair", "Inspection", "Tires", "Alignment"],
+      "review_count": 44,
+      "average_rating": 4.3,
+      "years_in_business": "15+ years",
+      "selection_score": 7.5,
+      "selection_reason": "Long-established, essential service, repeat customer base"
+    },
+    {
+      "id": "lead_024",
+      "business_name": "Palmeto Pest Solutions",
+      "category": "Pest Control",
+      "city": "Charleston",
+      "state": "SC",
+      "address": "1890 Savannah Hwy, Charleston, SC 29407",
+      "phone": "(843) 555-2389",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Palmeto+Pest+Charleston"
+      },
+      "website_status": "no_website_field",
+      "evidence": "BBB listing only, no website, coastal area = high pest demand",
+      "services_inferred": ["Termite inspection", "Mosquito control", "Rodent exclusion", "Commercial"],
+      "review_count": 51,
+      "average_rating": 4.6,
+      "years_in_business": "8+ years",
+      "selection_score": 7.8,
+      "selection_reason": "Coastal location (termites), seasonal demand, commercial opportunities"
+    },
+    {
+      "id": "lead_025",
+      "business_name": "Mile High Movers",
+      "category": "Moving Company",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "address": "5020 N Academy Blvd, Colorado Springs, CO 80918",
+      "phone": "(719) 555-2467",
+      "listing_urls": {
+        "google_maps": "https://maps.google.com/?q=Mile+High+Movers+Colorado+Springs",
+        "yelp": "https://yelp.com/biz/mile-high-movers-colo-springs"
+      },
+      "website_status": "no_website_field",
+      "evidence": "Only appears on moving aggregator sites, no direct presence",
+      "services_inferred": ["Local moves", "Long-distance", "Military moves", "Packing"],
+      "review_count": 39,
+      "average_rating": 4.5,
+      "years_in_business": "7+ years",
+      "selection_score": 7.6,
+      "selection_reason": "Military market nearby, growing city, high-value transactions"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw Lead Discovery System - Demo Hub</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .header {
+      text-align: center;
+      color: white;
+      margin-bottom: 40px;
+    }
+    .header h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+    .header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #1e293b;
+    }
+    .card p {
+      color: #64748b;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .card ul {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+    .card li {
+      padding: 6px 0;
+      color: #475569;
+      font-size: 14px;
+    }
+    .card li:before {
+      content: "✓ ";
+      color: #10b981;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #667eea;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #5568d3;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #667eea;
+      color: #667eea;
+    }
+    .btn-outline:hover {
+      background: #667eea;
+      color: white;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .stat-card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      color: white;
+    }
+    .stat-number {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .stat-label {
+      font-size: 14px;
+      opacity: 0.8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .top5 {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 40px;
+    }
+    .top5 h2 {
+      font-size: 28px;
+      margin-bottom: 24px;
+      color: #1e293b;
+    }
+    .lead-item {
+      display: flex;
+      align-items: center;
+      padding: 16px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      transition: border-color 0.3s;
+    }
+    .lead-item:hover {
+      border-color: #667eea;
+    }
+    .lead-rank {
+      font-size: 24px;
+      font-weight: 700;
+      color: #667eea;
+      margin-right: 20px;
+      min-width: 40px;
+    }
+    .lead-info {
+      flex: 1;
+    }
+    .lead-name {
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+    .lead-meta {
+      font-size: 14px;
+      color: #64748b;
+    }
+    .lead-score {
+      background: #10b981;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .footer {
+      text-align: center;
+      color: rgba(255,255,255,0.7);
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎯 OpenClaw Lead Discovery System</h1>
+      <p>Local Business Website Builder + Smart Chat Widget</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-number">25</div>
+        <div class="stat-label">Leads Found</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">8</div>
+        <div class="stat-label">States</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Top Picks</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Sites Built</div>
+      </div>
+    </div>
+
+    <!-- Top 5 Leads -->
+    <div class="top5">
+      <h2>🏆 Top 5 Selected Businesses</h2>
+      
+      <div class="lead-item">
+        <div class="lead-rank">#1</div>
+        <div class="lead-info">
+          <div class="lead-name">Bright Smile Dental Care</div>
+          <div class="lead-meta">Dentist • San Diego, CA • 156 reviews (4.7★)</div>
+        </div>
+        <div class="lead-score">9.5/10</div>
+      </div>
+      
+      <div class="lead-item">
+        <div class="lead-rank">#2</div>
+        <div class="lead-info">
+          <div class="lead-name">Cascade Dental Group</div>
+          <div class="lead-meta">Dentist • Seattle, WA • 127 reviews (4.5★)</div>
+        </div>
+        <div class="lead-score">9.3/10</div>
+      </div>
+      
+      <div class="lead-item">
+        <div class="lead-rank">#3</div>
+        <div class="lead-info">
+          <div class="lead-name">Golden State HVAC Solutions</div>
+          <div class="lead-meta">HVAC • Sacramento, CA • 89 reviews (4.4★)</div>
+        </div>
+        <div class="lead-score">9.2/10</div>
+      </div>
+      
+      <div class="lead-item">
+        <div class="lead-rank">#4</div>
+        <div class="lead-info">
+          <div class="lead-name">Silver State Med Spa</div>
+          <div class="lead-meta">Med Spa • Las Vegas, NV • 71 reviews (4.8★)</div>
+        </div>
+        <div class="lead-score">9.1/10</div>
+      </div>
+      
+      <div class="lead-item">
+        <div class="lead-rank">#5</div>
+        <div class="lead-info">
+          <div class="lead-name">Harbor View Real Estate</div>
+          <div class="lead-meta">Real Estate • Boston, MA • 29 reviews (4.8★)</div>
+        </div>
+        <div class="lead-score">8.9/10</div>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Bright Smile Dental Website</h3>
+        <p>Complete, production-ready website with modern UI, SEO optimization, and integrated chat widget.</p>
+        <ul>
+          <li>6 service pages</li>
+          <li>Responsive design</li>
+          <li>JSON-LD schema</li>
+          <li>Chat widget integrated</li>
+        </ul>
+        <a href="websites/bright-smile-dental/index.html" class="btn">View Website →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💬</div>
+        <h3>Smart Chat Widget</h3>
+        <p>Category-specific conversation flows that capture leads automatically. Works offline!</p>
+        <ul>
+          <li>8 conversation flows</li>
+          <li>Lead capture forms</li>
+          <li>LocalStorage demo</li>
+          <li>Mobile responsive</li>
+        </ul>
+        <a href="chat-widget/widget.js" class="btn btn-outline">View Widget Code →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>Lead Database</h3>
+        <p>25 qualified leads across 8 states with full contact info, review data, and selection scores.</p>
+        <ul>
+          <li>25 businesses</li>
+          <li>Review counts & ratings</li>
+          <li>Service inferences</li>
+          <li>Selection reasoning</li>
+        </ul>
+        <a href="leads/leads_database.json" class="btn btn-outline">View Leads →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📖</div>
+        <h3>Documentation</h3>
+        <p>Complete system documentation including setup guide, API references, and customization instructions.</p>
+        <ul>
+          <li>README guide</li>
+          <li>Project summary</li>
+          <li>API documentation</li>
+          <li>Customization guide</li>
+        </ul>
+        <a href="PROJECT_SUMMARY.md" class="btn btn-outline">Read Docs →</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Built by OpenClaw Lead Discovery System • 2026</p>
+      <p style="margin-top: 8px; font-size: 14px;">Demo environment • All business data is sample data for demonstration</p>
+    </div>
+  </div>
+</body>
+</html>
